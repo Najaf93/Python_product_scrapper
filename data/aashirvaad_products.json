@@ -1,0 +1,569 @@
+[
+  {
+    "name": "Shahi Garam Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/shahi-garam-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Aloo Dum Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/aloo-dum-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Paneer Paratha At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/frozen-naans-parathas/paneer-paratha.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Roasted Wheat Vermicelli At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/vermicelli/roasted-vermicelli.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad's Finger Millet Flour At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/millets/ragi-flour.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Dal Makhani",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-meals/dal-makhani.html",
+    "category": "Instant Meals",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Instant Mini Idli Sambar At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-meals/instant-mini-idli-sambar.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Rasam Powder",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/rasam-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Ready to Cook Upma - Instant Upma Mix At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-meals/instant-upma.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Iodized Salt At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/salt/iodized-saltoffer.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Wheat Vermicelli (Semiya) At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/vermicelli/vermicelli.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad's Iodized Crystal Salt at Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/salt/iodized-crystal-salt.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Multigrain Atta At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/multigrain-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Chaat Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/chaat-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Organic Masoor Dal",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-masoor-dal.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Atta with High Protein At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/high-protein-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Sambar Powder",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/sambar-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Low GI Sugar Release Control Atta for Diabetics | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/sugar-release-control-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Punjabi Chole Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/punjabi-chole-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Kitchen King Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/kitchen-king-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Instant Rice Dosa Mix At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-mixes/instant-rice-dosa.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Instant Suji Halwa Mix At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-meals/instant-halwa.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Black Pepper",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/black-pepper.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Garlic and Coriander Naan At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/frozen-naans-parathas/garlic-and-coriander-naan.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Byadagi chilli powder",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/byadagi-chilli-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Pepper Powder",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/pepper-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Poppy seeds",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/poppy-seeds.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Jeera",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/jeera.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Ajwain",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/ajwain.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Organic Urad Dal At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-urad-dal.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad's Millets Batter Mix at Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/millets/batter-mix.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Gluten-Free Atta Online at Best Prices | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/gluten-free-flour.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad's Himalayan Pink Salt at Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/salt/himalayan-pink-salt.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Readymade Chapati Packet At Best Price Online - Heat & Eat | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/ready-to-cook-chapati/rtc-chapati.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Paneer Butter Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-meals/paneer-butter-masala.html",
+    "category": "Instant Meals",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy 1 Get 1 FREE Aashirvaad Gulab Jamun Mix | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-mixes/instant-gulab-jamun-mix.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Fortified Chakki Atta At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/fortified-chakki-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Multi Millet Flour At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/millets/multi-millet-flour.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Paneer Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/paneer-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Mustard",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/mustard.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Kasuri Methi",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/kasuri-methi.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Organic Atta Flour At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/organic-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad's Superior MP Atta at Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/superior-mp-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Organic Chana Dal At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-chana-dal.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Bansi Rava At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/rava/bansi-rava.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Besan At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/besan/besan.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "4 Step Advantage",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/shudh-chakki-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Guntur & Byadagi Chilli Powder",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/guntur-byadagi-chilli-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Premium Chilli Powder",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/premium-chilli-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Cardamom",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/cardamom.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Samba Broken Wheat (Rava) At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/rava/samba-broken-wheat.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Pav Bhaji Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/pav-bhaji-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Sabji Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/sabji-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Organic Tur Dal At Best Price Online (Arhar Dal) | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-tur-dal.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Organic Urad Dal Whole",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-urad-dal-whole.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Saunf",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/saunf.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Organic Moong Dal At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-moong-dal.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Dal Masala",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/dal-masala.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Organic Kabuli Chana",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-kabuli-chana.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Frozen Aloo Paratha At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/frozen-naans-parathas/aloo-paratha.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Kashmiri Mirch Powder",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/kashmiri-chilli-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Iodized Salt At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/salt/iodized-salt.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "4 Step Advantage",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-mixes/instant-rava-idli.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad's MP Chakki Atta at Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/mp-chakki-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Dhania Powder At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/coriander-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Masala Karam",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/blended-spices/masala-karam.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Ready to Cook (Frozen) Tandoori Naan At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/frozen-naans-parathas/tandoori-naan.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad's Atta with Millets at Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/millets/atta-with-millets.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Malabar Paratha At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/frozen-naans-parathas/malabar-paratha.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Mirchi Powder - Buy Red Chillies Powder At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/red-chilli-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Aashirvaad Instant Rice Idli Mix At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-mixes/instant-rice-idli.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Instant Poha Mix At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/instant-meals/instant-poha.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Aashirvaad's Active Salt with 15% Less Sodium at Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/salt/salt-active.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Methi",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/methi.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Double Roasted Suji Rava At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/rava/double-roasted-suji-rava.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Select Sharbati Wheat Atta At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/atta/select-atta.html",
+    "category": "Atta",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Organic Rajma",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-rajma.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Aashirvaad Organic Atta Flour At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/organic/organic-atta.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Clove",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/whole-spices/clove.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Pure Cow Ghee by Svasti At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/ghee/svasti-ghee.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  },
+  {
+    "name": "Buy Tumeric Powder (Haldi) At Best Price Online | Aashirvaad",
+    "image_url": "https://s7ap1.scene7.com/is/content/itcportalprod/Logo_2",
+    "product_url": "https://aashirvaad.com/our-products/basic-spices/turmeric-powder.html",
+    "category": "Our Products",
+    "brand": "Aashirvaad"
+  }
+]
